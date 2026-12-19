@@ -22,18 +22,18 @@ languages.
 <summary>My activity on Github</summary>
 
 <!--RECENT_ACTIVITY:last_update-->
-> Last Updated: 18/12 22:39 (Europe/Paris)
+> Last Updated: 19/12 05:13 (Europe/Paris)
 <!--RECENT_ACTIVITY:last_update_end-->
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-2. ![prOpened] Opened PR [`#197`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-3. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-4. ![prOpened] Opened PR [`#196`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-5. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-6. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+1. ![prClosed] Closed PR [`#196`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+2. 💬 Commented on [#196](https://github.com/enimaloc/catapult/pull/196#issuecomment-7859682446) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+3. ![prClosed] Closed PR [`#194`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+4. 💬 Commented on [#194](https://github.com/enimaloc/catapult/pull/194#issuecomment-7859682073) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+5. ![prClosed] Closed PR [`#186`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+6. 💬 Commented on [#186](https://github.com/enimaloc/catapult/pull/186#issuecomment-7859681770) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
 7. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
 8. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-9. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+9. ![prOpened] Opened PR [`#197`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
 10. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
 <!--RECENT_ACTIVITY:end-->
 
