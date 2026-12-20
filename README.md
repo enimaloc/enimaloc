@@ -22,19 +22,19 @@ languages.
 <summary>My activity on Github</summary>
 
 <!--RECENT_ACTIVITY:last_update-->
-> Last Updated: 20/12 04:56 (Europe/Paris)
+> Last Updated: 20/12 12:44 (Europe/Paris)
 <!--RECENT_ACTIVITY:last_update_end-->
 <!--RECENT_ACTIVITY:start-->
-1. ![prOpened] Opened PR [`#209`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-2. ![prClosed] Closed PR [`#204`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-3. 💬 Commented on [#204](https://github.com/enimaloc/catapult/pull/204#issuecomment-7875137881) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-4. ![prOpened] Opened PR [`#206`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-5. ![prOpened] Opened PR [`#205`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-6. ![prOpened] Opened PR [`#204`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-7. ![prOpened] Opened PR [`#202`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-8. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-9. ![prClosed] Closed PR [`#197`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-10. 💬 Commented on [#197](https://github.com/enimaloc/catapult/pull/197#issuecomment-7864986622) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+1. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+2. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+3. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+4. ![prOpened] Opened PR [`#209`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+5. ![prClosed] Closed PR [`#204`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+6. 💬 Commented on [#204](https://github.com/enimaloc/catapult/pull/204#issuecomment-7875137881) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+7. ![prOpened] Opened PR [`#206`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+8. ![prOpened] Opened PR [`#205`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+9. ![prOpened] Opened PR [`#204`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+10. ![prOpened] Opened PR [`#202`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </details>
