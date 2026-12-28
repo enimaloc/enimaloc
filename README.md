@@ -22,7 +22,7 @@ languages.
 <summary>My activity on Github</summary>
 
 <!--RECENT_ACTIVITY:last_update-->
-> Last Updated: 28/12 01:40 (Europe/Paris)
+> Last Updated: 28/12 11:55 (Europe/Paris)
 <!--RECENT_ACTIVITY:last_update_end-->
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
@@ -31,10 +31,10 @@ languages.
 4. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
 5. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
 6. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-7. ![prOpened] Opened PR [`#216`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-8. ![prOpened] Opened PR [`#215`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-9. ![prOpened] Opened PR [`#213`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
-10. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+7. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+8. ⬆️ Pushed undefined commit(s) to [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+9. ![prOpened] Opened PR [`#216`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
+10. ![prOpened] Opened PR [`#215`](undefined) in [enimaloc/catapult](https://github.com/enimaloc/catapult)<br>
 <!--RECENT_ACTIVITY:end-->
 
 </details>
